@@ -1,0 +1,9 @@
+{
+  "logChannelId": "1498327788380360837",
+  "whitelistedUserIds": [
+    "1466807425171460267"
+  ],
+  "whitelistedRoleIds": [],
+  "antiNukeEnabled": true,
+  "antiRaidEnabled": true
+}
